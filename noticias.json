@@ -1,6 +1,15 @@
 {
-  "actualizada": "2026-12-29T20:38:15.535Z",
+  "actualizada": "2026-12-30T23:35:00.976Z",
   "items": [
+    {
+      "id": "https://www.mifuturo.cl/el-154-de-los-estudiantes-de-pregrado-estudia-en-una-region-distinta-a-la-de-su-egreso-escolar-en-2026/",
+      "title": "El 15,4% de los estudiantes de Pregrado estudia en una región distinta a la de su egreso escolar en 2026",
+      "summary": "En total, son 169.357 estudiantes que cambiaron de región para cursar Educación Superior. La Región Metropolitana recibe al 42,3% de ellos y O’Higgins es la región desde la que más estudiantes salen.",
+      "publishedAt": "2026-12-28",
+      "sourceName": "Mi Futuro (Mineduc)",
+      "sourceUrl": "https://www.mifuturo.cl/el-154-de-los-estudiantes-de-pregrado-estudia-en-una-region-distinta-a-la-de-su-egreso-escolar-en-2026/",
+      "topic": "Educación superior"
+    },
     {
       "id": "https://www.mifuturo.cl/matricula-extranjera-regular-en-educacion-superior-crece-un-219-en-2025/",
       "title": "Matrícula extranjera regular en educación superior crece un 21,9% en 2025",
@@ -98,15 +107,6 @@
       "publishedAt": "2026-02-04",
       "sourceName": "Mi Futuro (Mineduc)",
       "sourceUrl": "https://www.mifuturo.cl/fichas-regionales-de-educacion-superior-2025x/",
-      "topic": "Educación superior"
-    },
-    {
-      "id": "https://www.mifuturo.cl/el-505-de-los-egresados-de-ensenanza-media-de-2024-accedieron-de-forma-inmediata-a-la-educacion-superior/",
-      "title": "El 50,5% de los egresados de Enseñanza Media en 2024 accedieron de forma inmediata a Educación Superior",
-      "summary": "Revisa los detalles en la publicación original.",
-      "publishedAt": "2025-10-20",
-      "sourceName": "Mi Futuro (Mineduc)",
-      "sourceUrl": "https://www.mifuturo.cl/el-505-de-los-egresados-de-ensenanza-media-de-2024-accedieron-de-forma-inmediata-a-la-educacion-superior/",
       "topic": "Educación superior"
     }
   ]
